@@ -6,4 +6,4 @@ I'm the front-end lead and a full-stack engineer at Saeko, a school management p
 
 I like staying close to where the tools are heading. For about a year I've developed with AI coding agents, running several in parallel with review and verification steps.
 
-[LinkedIn](https://www.linkedin.com/in/gil-diego/) · [diegogilhz@gmail.com](mailto:diegogilhz@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/gil-diego/) · [contact@diegogil.dev](mailto:contact@diegogil.dev)
